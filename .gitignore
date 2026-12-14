@@ -1,0 +1,11 @@
+# Saídas geradas (dados voláteis, recriáveis com scraper.py)
+dados/
+dashboard.html
+dashboard_filtrado.html
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Config local do agente
+.commandcode/
